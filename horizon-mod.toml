@@ -1,6 +1,6 @@
-id = "clientsort"
+id = "clientsort_hmod"
 name = "ClientSort"
-version = "0.1.1"
+version = "0.1.2"
 description = "Sort, fill stacks, restock and transfer with buttons and keys on every inventory, from the client alone. A Horizon port of ClientSort by TerminalMC."
 authors = ["OrangeRosee"]
 credits = "ClientSort by TerminalMC: sort orders, inventory operations, button textures and translations (Apache-2.0)"

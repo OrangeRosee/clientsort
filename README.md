@@ -5,6 +5,10 @@ A port to [Horizon](https://gitlab.com/horizon-rust/horizon) of
 
 Sorts and moves items in inventories from the client alone: it works on any server.
 
+The mod id is `clientsort_hmod`: the catalog keeps `clientsort` for an earlier, separate port by
+DeportedToHell (an old-format `.hnmod`, now archived). This is a new port, not a continuation of
+that one.
+
 ## What it does
 
 - **Sort** an inventory (middle mouse over a slot, or the sort button). Orders: creative tab order
@@ -24,10 +28,10 @@ Sorts and moves items in inventories from the client alone: it works on any serv
 ## Settings
 
 - Options > Mods > ClientSort: every option of the original's config.
-- `horizon-mod-data/clientsort/policies.txt`: the policies, one per line, in the original's format
+- `horizon-mod-data/clientsort_hmod/policies.txt`: the policies, one per line, in the original's format
   with the menu type id (such as `minecraft:generic_9x3`, or `player` for the player's inventory)
   in place of the Java class.
-- `horizon-mod-data/clientsort/lists.txt`: the start and end items for sorting and the type match
+- `horizon-mod-data/clientsort_hmod/lists.txt`: the start and end items for sorting and the type match
   tags. The `/clientsort` client command edits them too:
   `/clientsort start add minecraft:red_shulker_box`, `/clientsort end list`,
   `/clientsort tags remove enchantable/armor`, `/clientsort reload`.

@@ -1,12 +1,12 @@
-# Package receipt: ClientSort 0.1.1
+# Package receipt: ClientSort 0.1.2
 
 | field | value |
 |---|---|
-| version | `0.1.1` |
-| file | `clientsort-0.1.1.hmod` |
-| bytes | 96,892 |
-| sha256 | `c1691537178a4282515ed5ff015ac7be0980bc293b16c8e6337f7941a19144f2` |
-| source | tag `v0.1.1`: the tree there is the source that produced the archive |
+| version | `0.1.2` |
+| file | `clientsort_hmod-0.1.2.hmod` |
+| bytes | 97,164 |
+| sha256 | `effc2a0a48a899be5ef8d5366b2e4f25b305a3fd69fc8bf760e5e3f89df96648` |
+| source | tag `v0.1.2`: the tree there is the source that produced the archive |
 | game | 26.3 |
 | horizon | `8c402229c92778294e2a729623355f8427372a3c` |
 | horizon-mixins | `e59da9094f0c2fdda6c627fe9eff22dec6a906f0` |

@@ -15,7 +15,7 @@ use crate::tables;
 use mod_api::*;
 use std::collections::{BTreeSet, HashMap, HashSet, VecDeque};
 
-pub const MOD_ID: &str = "clientsort";
+pub const MOD_ID: &str = "clientsort_hmod";
 const W: f32 = 13.0;
 const H: f32 = 13.0;
 const SPACING: f32 = 1.0;
