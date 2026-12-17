@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 TerminalMC
 // Ported from ClientSort by TerminalMC (https://github.com/TerminalMC/ClientSort), Apache-2.0:
 // the options of its config (Config.Options) with their defaults, on Horizon's mod page.
 

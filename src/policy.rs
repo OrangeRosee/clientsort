@@ -1,4 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
+// Copyright 2021 Evan Steinkerchner (Roundaround)
+// Copyright 2026 TerminalMC
 // Ported from ClientSort by TerminalMC (https://github.com/TerminalMC/ClientSort), Apache-2.0:
 // the per-inventory policies (ClassPolicy, Policy, PolicyManager) and their defaults.
 

@@ -1,4 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
+// Copyright 2021 Evan Steinkerchner (Roundaround)
+// Copyright 2022 Siphalor
+// Copyright 2026 TerminalMC
+// The button and editor parts come from Roundaround's Inventory Management (MIT, see NOTICE).
 // Ported from ClientSort by TerminalMC (https://github.com/TerminalMC/ClientSort), Apache-2.0:
 // the trigger buttons and their layout (TriggerButtonManager, TriggerButton), the keybinds
 // (KeybindManager), the scopes (ContainerScreenHelper, SingleUseOperator), the paced clicks
@@ -22,7 +26,7 @@ const SPACING: f32 = 1.0;
 
 /// The mod's key mappings: id, label, default key.
 pub const KEYS: [(&str, &str, &str); 6] = [
-    ("sort", "key.clientsort.op.sort", "key.mouse.middle"),
+    ("sort", "key.clientsort.op.sort", "key.keyboard.unknown"),
     ("stack_fill", "key.clientsort.op.stackFill", "key.keyboard.unknown"),
     ("match_transfer", "key.clientsort.op.matchTransfer", "key.keyboard.unknown"),
     ("transfer", "key.clientsort.op.transfer", "key.keyboard.unknown"),

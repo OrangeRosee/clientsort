@@ -1,4 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
+// Copyright 2022 Siphalor
+// Copyright 2026 TerminalMC
 // Ported from ClientSort by TerminalMC (https://github.com/TerminalMC/ClientSort), Apache-2.0:
 // the sort orders (SortOrder, StackComparison) and the client operator's click plans
 // (ClientSurvivalOperator), translated from Java to Rust.

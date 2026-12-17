@@ -1,4 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
+// Copyright 2021 Evan Steinkerchner (Roundaround)
+// Copyright 2022 Siphalor
+// Copyright 2026 TerminalMC
 // A port to Horizon of ClientSort by TerminalMC (https://github.com/TerminalMC/ClientSort),
 // Apache License 2.0. The sort orders, the inventory operations, the policies, the button
 // textures and the translations are TerminalMC's; this Rust code is a port of them.

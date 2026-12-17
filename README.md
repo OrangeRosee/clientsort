@@ -9,15 +9,19 @@ The mod id is `clientsort_hmod`: the catalog keeps `clientsort` for an earlier, 
 DeportedToHell (an old-format `.hnmod`, now archived). This is a new port, not a continuation of
 that one.
 
+**Multiplayer:** some servers may disallow inventory sorting tools or their anticheat may flag
+fast clicks. Check the server's rules before you use this mod there.
+
 ## What it does
 
-- **Sort** an inventory (middle mouse over a slot, or the sort button). Orders: creative tab order
+- **Sort** an inventory (the sort button, or the sort key over a slot). Orders: creative tab order
   (default), quantity (hold Shift), alphabet (hold Ctrl) and raw id (hold Alt); each can be changed.
 - **Fill stacks**: tops up the stacks on one side from the other.
 - **Restock**: moves only the items that are already on the other side.
 - **Transfer**: moves everything to the other side.
 - Small buttons beside the inventory for each operation, with the original's pictures.
-- Keys for every operation (Options > Controls > ClientSort); only sort has a default key.
+- Keys for every operation (Options > Controls > ClientSort). All are unbound at first; bind sort
+  to the middle mouse button to sort as the original does.
 - Per-inventory policies: which operations and buttons each inventory has, its button position,
   ignored slots, and an operation run automatically when it opens.
 - An editor on the inventory screen itself: right-click a button to open it. Drag the buttons or
@@ -48,10 +52,13 @@ that one.
 - **Lists and policies** are edited in the files and with `/clientsort`, because Horizon's mod page
   has no text lists.
 - **Sounds:** the interaction sound is chosen from a list of game sounds instead of typed in.
+- **The sort key is unbound** at first (the original binds it to the middle mouse button), as
+  the catalog asks of tweaks that change input.
 - Unknown inventories have the operations by key but no buttons, as in the original.
 
 ## Credits and license
 
-ClientSort is by TerminalMC (based on Mouse Wheelie by Siphalor). Its sort orders, operations,
+ClientSort is by TerminalMC, with code from Mouse Wheelie by Siphalor (Apache-2.0) and Inventory
+Management by Roundaround (MIT); their notices are in `NOTICE`. Its sort orders, operations,
 policies, button textures and translations are used here under the Apache License 2.0; see
-`LICENSE`. This Rust port is under the same license.
+`LICENSE` and `NOTICE`. This Rust port is under the same license.
